@@ -1,4 +1,4 @@
-# 👋 Hi, I’m Jagrut Nemade
+# Hi, I’m Jagrut Nemade
 
  **MS in Data Science @ UW–Madison**  
  Experience: AI/ML Engineer (Research) | Data Analyst (Deloitte)  
@@ -6,16 +6,17 @@
 
 ---
 
-## 🔬 About Me
+## About Me
 I’m passionate about designing **scalable AI and data systems** that bring research into real-world impact.  
-My work spans across **machine learning algorithms, deep neural networks, and statistical analysis**, with a strong focus on building end-to-end **data pipelines and applied AI systems**.  
-I have hands-on experience in **LLMs, RAG pipelines, vector databases, and big data engineering**, along with expertise in deploying solutions for **ETL, dashboards, and cloud integration**.  
-Alongside research, I actively contribute to **open-source projects** and collaborate on advancing efficient ML methods.
+My work spans **machine learning algorithms, deep neural networks, and statistical analysis**, with a strong focus on end-to-end **data pipelines** and applied AI systems.  
+I specialize in **efficient training** of ML models using **Active Learning**, smart data selection, and robust evaluation to **reduce compute and labeling costs while preserving accuracy**.  
+I have hands-on experience with **LLMs, RAG pipelines, vector databases, and big-data engineering**, and I deploy solutions across **ETL, analytics dashboards, and cloud integrations**.  
+Alongside research, I actively contribute to **open-source projects** and collaborate on advancing **efficient ML methods**.
 
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 **Languages:** Python, SQL, R, C++, MATLAB, Java, JavaScript  
 
 **Frameworks & Libraries:** PyTorch, TensorFlow, Scikit-Learn, Pandas, NumPy, Matplotlib, NLTK  
